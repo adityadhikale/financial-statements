@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pandas
+pdfplumber
+pydantic
+python-multipart
+requests
+openpyxl
+xlrd
+pytest

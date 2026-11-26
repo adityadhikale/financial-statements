@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+
+# Confidential: statements, generated reports, personal categorization rules
+data/uploads/
+data/user_rules.json
+/bank_samples/
+/reports/
+*.xlsx
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# Input statements and generated reports (confidential); keep the folders and READMEs
+/input/*
+!/input/.gitkeep
+!/input/README.txt
+!/input/opening_balances.example.json
+/output/*
+!/output/.gitkeep
+!/output/README.txt
+
+# Local handoff notes for new chats (never committed)
+HANDOFF.md
